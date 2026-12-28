@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Jamsheer Hussain K — Simulation &amp; Robot Learning</title>
+  <desc id="desc">Minimal editorial animated GitHub profile header for Jamsheer Hussain K, Simulation Engineer working on Simulation, Reinforcement Learning, Computer Vision, and Digital Twins.</desc>
+
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#fafafa" />
+    </linearGradient>
+
+    <radialGradient id="sculpture-glow" cx="714" cy="148" r="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft horizontal fade mask for continuous phase waves -->
+    <linearGradient id="wave-fade-grad" x1="566" y1="0" x2="862" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="white" stop-opacity="0" />
+      <stop offset="18%" stop-color="white" stop-opacity="1" />
+      <stop offset="82%" stop-color="white" stop-opacity="1" />
+      <stop offset="100%" stop-color="white" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="wave-mask">
+      <rect x="566" y="42" width="296" height="212" fill="url(#wave-fade-grad)" />
+    </mask>
+
+    <!-- Hairline glint gradient -->
+    <linearGradient id="glint-grad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0" />
+      <stop offset="50%" stop-color="#09090b" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="divider-clip">
+      <rect x="48" y="254" width="804" height="4" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Subtle entrance settle (never hides text at t=0 for static previews) */
+    @keyframes gentleSettle {
+      0% { opacity: 0.85; transform: translateY(3px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .reveal-1 { animation: gentleSettle 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .reveal-2 { animation: gentleSettle 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .reveal-3 { animation: gentleSettle 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .reveal-4 { animation: gentleSettle 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .reveal-5 { animation: gentleSettle 1.0s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    /* Living presence pulse */
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.65; }
+      70% { transform: scale(2.8); opacity: 0; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+    .dot-pulse {
+      animation: pulseRing 3.2s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+    }
+
+    /* Seamless periodic trajectory waves (exact period = 140px) */
+    @keyframes waveFlowA {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-140px); }
+    }
+    @keyframes waveFlowB {
+      0% { transform: translateX(-140px); }
+      100% { transform: translateX(0px); }
+    }
+    .wave-a { animation: waveFlowA 6.8s linear infinite; }
+    .wave-b { animation: waveFlowB 10.5s linear infinite; }
+    .wave-c { animation: waveFlowA 14.0s linear infinite; }
+
+    /* Meditative orbital rotations around local (0, 0) */
+    @keyframes spinCW {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    .orbit-outer { animation: spinCW 56s linear infinite; }
+    .orbit-inner { animation: spinCCW 38s linear infinite; }
+    .orbit-node  { animation: spinCW 18s linear infinite; }
+
+    /* Subtle node halo breathe */
+    @keyframes nodeBreathe {
+      0%, 100% { transform: scale(1); opacity: 0.45; }
+      50% { transform: scale(1.6); opacity: 0.12; }
+    }
+    .node-halo { animation: nodeBreathe 2.8s ease-in-out infinite; }
+
+    /* Architectural hairline light sweep */
+    @keyframes glintSweep {
+      0% { transform: translateX(-160px); opacity: 0; }
+      10% { opacity: 1; }
+      55% { transform: translateX(860px); opacity: 1; }
+      65%, 100% { transform: translateX(860px); opacity: 0; }
+    }
+    .glint-bar { animation: glintSweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+
+    /* Subtle sequential focus-pillar illumination */
+    @keyframes focusGlow {
+      0%, 8%, 30%, 100% { fill: #71717a; }
+      14%, 22% { fill: #09090b; }
+    }
+    .focus-1 { animation: focusGlow 12s ease-in-out 0s infinite; }
+    .focus-2 { animation: focusGlow 12s ease-in-out 3s infinite; }
+    .focus-3 { animation: focusGlow 12s ease-in-out 6s infinite; }
+    .focus-4 { animation: focusGlow 12s ease-in-out 9s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-1, .reveal-2, .reveal-3, .reveal-4, .reveal-5,
+      .dot-pulse, .wave-a, .wave-b, .wave-c,
+      .orbit-outer, .orbit-inner, .orbit-node,
+      .node-halo, .glint-bar,
+      .focus-1, .focus-2, .focus-3, .focus-4 {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Editorial Card Frame -->
+  <rect x="0.5" y="0.5" width="899" height="319" rx="16" fill="url(#card-bg)" stroke="#e4e4e7" stroke-width="1" />
+
+  <!-- Subtle radial aura behind right kinetic sculpture -->
+  <circle cx="714" cy="148" r="135" fill="url(#sculpture-glow)" />
+
+  <!-- Architectural corner registration marks -->
+  <g stroke="#d4d4d8" stroke-width="1" opacity="0.65">
+    <path d="M 18 28 L 18 18 L 28 18" />
+    <path d="M 872 18 L 882 18 L 882 28" />
+    <path d="M 18 292 L 18 302 L 28 302" />
+    <path d="M 872 302 L 882 302 L 882 292" />
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT VISUAL: MINIMAL KINEMATIC / PHASE-SPACE SCULPTURE   -->
+  <!-- ========================================================= -->
+  <g id="kinetic-sculpture">
+    <!-- Subtle radial coordinate dot matrix -->
+    <g fill="#a1a1aa">
+      <circle cx="618.0" cy="116.0" r="1.05" opacity="0.08" />
+      <circle cx="618.0" cy="132.0" r="1.05" opacity="0.08" />
+      <circle cx="618.0" cy="148.0" r="1.05" opacity="0.08" />
+      <circle cx="618.0" cy="164.0" r="1.05" opacity="0.08" />
+      <circle cx="618.0" cy="180.0" r="1.05" opacity="0.08" />
+      <circle cx="634.0" cy="84.0" r="1.05" opacity="0.08" />
+      <circle cx="634.0" cy="100.0" r="1.05" opacity="0.10" />
+      <circle cx="634.0" cy="116.0" r="1.05" opacity="0.16" />
+      <circle cx="634.0" cy="132.0" r="1.05" opacity="0.19" />
+      <circle cx="634.0" cy="148.0" r="1.05" opacity="0.20" />
+      <circle cx="634.0" cy="164.0" r="1.05" opacity="0.19" />
+      <circle cx="634.0" cy="180.0" r="1.05" opacity="0.16" />
+      <circle cx="634.0" cy="196.0" r="1.05" opacity="0.10" />
+      <circle cx="634.0" cy="212.0" r="1.05" opacity="0.08" />
+      <circle cx="650.0" cy="68.0" r="1.05" opacity="0.08" />
+      <circle cx="650.0" cy="84.0" r="1.05" opacity="0.12" />
+      <circle cx="650.0" cy="100.0" r="1.05" opacity="0.20" />
+      <circle cx="650.0" cy="116.0" r="1.05" opacity="0.26" />
+      <circle cx="650.0" cy="132.0" r="1.05" opacity="0.29" />
+      <circle cx="650.0" cy="148.0" r="1.05" opacity="0.30" />
+      <circle cx="650.0" cy="164.0" r="1.05" opacity="0.29" />
+      <circle cx="650.0" cy="180.0" r="1.05" opacity="0.26" />
+      <circle cx="650.0" cy="196.0" r="1.05" opacity="0.20" />
+      <circle cx="650.0" cy="212.0" r="1.05" opacity="0.12" />
+      <circle cx="650.0" cy="228.0" r="1.05" opacity="0.08" />
+      <circle cx="666.0" cy="68.0" r="1.05" opacity="0.10" />
+      <circle cx="666.0" cy="84.0" r="1.05" opacity="0.20" />
+      <circle cx="666.0" cy="100.0" r="1.05" opacity="0.28" />
+      <circle cx="666.0" cy="116.0" r="1.05" opacity="0.34" />
+      <circle cx="666.0" cy="132.0" r="1.05" opacity="0.38" />
+      <circle cx="666.0" cy="148.0" r="1.05" opacity="0.40" />
+      <circle cx="666.0" cy="164.0" r="1.05" opacity="0.38" />
+      <circle cx="666.0" cy="180.0" r="1.05" opacity="0.34" />
+      <circle cx="666.0" cy="196.0" r="1.05" opacity="0.28" />
+      <circle cx="666.0" cy="212.0" r="1.05" opacity="0.20" />
+      <circle cx="666.0" cy="228.0" r="1.05" opacity="0.10" />
+      <circle cx="682.0" cy="52.0" r="1.05" opacity="0.08" />
+      <circle cx="682.0" cy="68.0" r="1.05" opacity="0.16" />
+      <circle cx="682.0" cy="84.0" r="1.05" opacity="0.26" />
+      <circle cx="682.0" cy="100.0" r="1.05" opacity="0.34" />
+      <circle cx="682.0" cy="116.0" r="1.05" opacity="0.41" />
+      <circle cx="682.0" cy="132.0" r="1.05" opacity="0.45" />
+      <circle cx="682.0" cy="148.0" r="1.05" opacity="0.47" />
+      <circle cx="682.0" cy="164.0" r="1.05" opacity="0.45" />
+      <circle cx="682.0" cy="180.0" r="1.05" opacity="0.41" />
+      <circle cx="682.0" cy="196.0" r="1.05" opacity="0.34" />
+      <circle cx="682.0" cy="212.0" r="1.05" opacity="0.26" />
+      <circle cx="682.0" cy="228.0" r="1.05" opacity="0.16" />
+      <circle cx="682.0" cy="244.0" r="1.05" opacity="0.08" />
+      <circle cx="698.0" cy="52.0" r="1.05" opacity="0.08" />
+      <circle cx="698.0" cy="68.0" r="1.05" opacity="0.19" />
+      <circle cx="698.0" cy="84.0" r="1.05" opacity="0.29" />
+      <circle cx="698.0" cy="100.0" r="1.05" opacity="0.38" />
+      <circle cx="698.0" cy="116.0" r="1.05" opacity="0.45" />
+      <circle cx="698.0" cy="132.0" r="1.05" opacity="0.50" />
+      <circle cx="698.0" cy="148.0" r="1.05" opacity="0.52" />
+      <circle cx="698.0" cy="164.0" r="1.05" opacity="0.50" />
+      <circle cx="698.0" cy="180.0" r="1.05" opacity="0.45" />
+      <circle cx="698.0" cy="196.0" r="1.05" opacity="0.38" />
+      <circle cx="698.0" cy="212.0" r="1.05" opacity="0.29" />
+      <circle cx="698.0" cy="228.0" r="1.05" opacity="0.19" />
+      <circle cx="698.0" cy="244.0" r="1.05" opacity="0.08" />
+      <circle cx="714.0" cy="52.0" r="1.05" opacity="0.08" />
+      <circle cx="714.0" cy="68.0" r="1.05" opacity="0.20" />
+      <circle cx="714.0" cy="84.0" r="1.05" opacity="0.30" />
+      <circle cx="714.0" cy="100.0" r="1.05" opacity="0.40" />
+      <circle cx="714.0" cy="116.0" r="1.05" opacity="0.47" />
+      <circle cx="714.0" cy="132.0" r="1.05" opacity="0.52" />
+      <circle cx="714.0" cy="148.0" r="1.05" opacity="0.55" />
+      <circle cx="714.0" cy="164.0" r="1.05" opacity="0.52" />
+      <circle cx="714.0" cy="180.0" r="1.05" opacity="0.47" />
+      <circle cx="714.0" cy="196.0" r="1.05" opacity="0.40" />
+      <circle cx="714.0" cy="212.0" r="1.05" opacity="0.30" />
+      <circle cx="714.0" cy="228.0" r="1.05" opacity="0.20" />
+      <circle cx="714.0" cy="244.0" r="1.05" opacity="0.08" />
+      <circle cx="730.0" cy="52.0" r="1.05" opacity="0.08" />
+      <circle cx="730.0" cy="68.0" r="1.05" opacity="0.19" />
+      <circle cx="730.0" cy="84.0" r="1.05" opacity="0.29" />
+      <circle cx="730.0" cy="100.0" r="1.05" opacity="0.38" />
+      <circle cx="730.0" cy="116.0" r="1.05" opacity="0.45" />
+      <circle cx="730.0" cy="132.0" r="1.05" opacity="0.50" />
+      <circle cx="730.0" cy="148.0" r="1.05" opacity="0.52" />
+      <circle cx="730.0" cy="164.0" r="1.05" opacity="0.50" />
+      <circle cx="730.0" cy="180.0" r="1.05" opacity="0.45" />
+      <circle cx="730.0" cy="196.0" r="1.05" opacity="0.38" />
+      <circle cx="730.0" cy="212.0" r="1.05" opacity="0.29" />
+      <circle cx="730.0" cy="228.0" r="1.05" opacity="0.19" />
+      <circle cx="730.0" cy="244.0" r="1.05" opacity="0.08" />
+      <circle cx="746.0" cy="52.0" r="1.05" opacity="0.08" />
+      <circle cx="746.0" cy="68.0" r="1.05" opacity="0.16" />
+      <circle cx="746.0" cy="84.0" r="1.05" opacity="0.26" />
+      <circle cx="746.0" cy="100.0" r="1.05" opacity="0.34" />
+      <circle cx="746.0" cy="116.0" r="1.05" opacity="0.41" />
+      <circle cx="746.0" cy="132.0" r="1.05" opacity="0.45" />
+      <circle cx="746.0" cy="148.0" r="1.05" opacity="0.47" />
+      <circle cx="746.0" cy="164.0" r="1.05" opacity="0.45" />
+      <circle cx="746.0" cy="180.0" r="1.05" opacity="0.41" />
+      <circle cx="746.0" cy="196.0" r="1.05" opacity="0.34" />
+      <circle cx="746.0" cy="212.0" r="1.05" opacity="0.26" />
+      <circle cx="746.0" cy="228.0" r="1.05" opacity="0.16" />
+      <circle cx="746.0" cy="244.0" r="1.05" opacity="0.08" />
+      <circle cx="762.0" cy="68.0" r="1.05" opacity="0.10" />
+      <circle cx="762.0" cy="84.0" r="1.05" opacity="0.20" />
+      <circle cx="762.0" cy="100.0" r="1.05" opacity="0.28" />
+      <circle cx="762.0" cy="116.0" r="1.05" opacity="0.34" />
+      <circle cx="762.0" cy="132.0" r="1.05" opacity="0.38" />
+      <circle cx="762.0" cy="148.0" r="1.05" opacity="0.40" />
+      <circle cx="762.0" cy="164.0" r="1.05" opacity="0.38" />
+      <circle cx="762.0" cy="180.0" r="1.05" opacity="0.34" />
+      <circle cx="762.0" cy="196.0" r="1.05" opacity="0.28" />
+      <circle cx="762.0" cy="212.0" r="1.05" opacity="0.20" />
+      <circle cx="762.0" cy="228.0" r="1.05" opacity="0.10" />
+      <circle cx="778.0" cy="68.0" r="1.05" opacity="0.08" />
+      <circle cx="778.0" cy="84.0" r="1.05" opacity="0.12" />
+      <circle cx="778.0" cy="100.0" r="1.05" opacity="0.20" />
+      <circle cx="778.0" cy="116.0" r="1.05" opacity="0.26" />
+      <circle cx="778.0" cy="132.0" r="1.05" opacity="0.29" />
+      <circle cx="778.0" cy="148.0" r="1.05" opacity="0.30" />
+      <circle cx="778.0" cy="164.0" r="1.05" opacity="0.29" />
+      <circle cx="778.0" cy="180.0" r="1.05" opacity="0.26" />
+      <circle cx="778.0" cy="196.0" r="1.05" opacity="0.20" />
+      <circle cx="778.0" cy="212.0" r="1.05" opacity="0.12" />
+      <circle cx="778.0" cy="228.0" r="1.05" opacity="0.08" />
+      <circle cx="794.0" cy="84.0" r="1.05" opacity="0.08" />
+      <circle cx="794.0" cy="100.0" r="1.05" opacity="0.10" />
+      <circle cx="794.0" cy="116.0" r="1.05" opacity="0.16" />
+      <circle cx="794.0" cy="132.0" r="1.05" opacity="0.19" />
+      <circle cx="794.0" cy="148.0" r="1.05" opacity="0.20" />
+      <circle cx="794.0" cy="164.0" r="1.05" opacity="0.19" />
+      <circle cx="794.0" cy="180.0" r="1.05" opacity="0.16" />
+      <circle cx="794.0" cy="196.0" r="1.05" opacity="0.10" />
+      <circle cx="794.0" cy="212.0" r="1.05" opacity="0.08" />
+      <circle cx="810.0" cy="116.0" r="1.05" opacity="0.08" />
+      <circle cx="810.0" cy="132.0" r="1.05" opacity="0.08" />
+      <circle cx="810.0" cy="148.0" r="1.05" opacity="0.08" />
+      <circle cx="810.0" cy="164.0" r="1.05" opacity="0.08" />
+      <circle cx="810.0" cy="180.0" r="1.05" opacity="0.08" />
+    </g>
+
+    <!-- Hairline crosshairs centered at (714, 148) -->
+    <g stroke="#e4e4e7" stroke-width="0.75" opacity="0.85">
+      <line x1="600" y1="148" x2="828" y2="148" stroke-dasharray="2 5" />
+      <line x1="714" y1="42" x2="714" y2="250" stroke-dasharray="2 5" />
+    </g>
+
+    <!-- Concentric rotating precision rings -->
+    <g transform="translate(714, 148)">
+      <!-- Outer tick ring -->
+      <g class="orbit-outer" stroke="#d4d4d8" stroke-width="0.9">
+        <circle cx="0" cy="0" r="95" stroke="#e4e4e7" stroke-width="0.9" stroke-dasharray="4 6" />
+      <line x1="89.00" y1="0.00" x2="98.50" y2="0.00" opacity="0.55" />
+      <line x1="90.60" y1="15.98" x2="95.53" y2="16.84" opacity="0.24" />
+      <line x1="86.45" y1="31.47" x2="91.15" y2="33.18" opacity="0.24" />
+      <line x1="79.67" y1="46.00" x2="84.00" y2="48.50" opacity="0.24" />
+      <line x1="70.48" y1="59.14" x2="74.31" y2="62.35" opacity="0.24" />
+      <line x1="59.14" y1="70.48" x2="62.35" y2="74.31" opacity="0.24" />
+      <line x1="46.00" y1="79.67" x2="48.50" y2="84.00" opacity="0.24" />
+      <line x1="31.47" y1="86.45" x2="33.18" y2="91.15" opacity="0.24" />
+      <line x1="15.98" y1="90.60" x2="16.84" y2="95.53" opacity="0.24" />
+      <line x1="0.00" y1="89.00" x2="0.00" y2="98.50" opacity="0.55" />
+      <line x1="-15.98" y1="90.60" x2="-16.84" y2="95.53" opacity="0.24" />
+      <line x1="-31.47" y1="86.45" x2="-33.18" y2="91.15" opacity="0.24" />
+      <line x1="-46.00" y1="79.67" x2="-48.50" y2="84.00" opacity="0.24" />
+      <line x1="-59.14" y1="70.48" x2="-62.35" y2="74.31" opacity="0.24" />
+      <line x1="-70.48" y1="59.14" x2="-74.31" y2="62.35" opacity="0.24" />
+      <line x1="-79.67" y1="46.00" x2="-84.00" y2="48.50" opacity="0.24" />
+      <line x1="-86.45" y1="31.47" x2="-91.15" y2="33.18" opacity="0.24" />
+      <line x1="-90.60" y1="15.98" x2="-95.53" y2="16.84" opacity="0.24" />
+      <line x1="-89.00" y1="0.00" x2="-98.50" y2="0.00" opacity="0.55" />
+      <line x1="-90.60" y1="-15.98" x2="-95.53" y2="-16.84" opacity="0.24" />
+      <line x1="-86.45" y1="-31.47" x2="-91.15" y2="-33.18" opacity="0.24" />
+      <line x1="-79.67" y1="-46.00" x2="-84.00" y2="-48.50" opacity="0.24" />
+      <line x1="-70.48" y1="-59.14" x2="-74.31" y2="-62.35" opacity="0.24" />
+      <line x1="-59.14" y1="-70.48" x2="-62.35" y2="-74.31" opacity="0.24" />
+      <line x1="-46.00" y1="-79.67" x2="-48.50" y2="-84.00" opacity="0.24" />
+      <line x1="-31.47" y1="-86.45" x2="-33.18" y2="-91.15" opacity="0.24" />
+      <line x1="-15.98" y1="-90.60" x2="-16.84" y2="-95.53" opacity="0.24" />
+      <line x1="-0.00" y1="-89.00" x2="-0.00" y2="-98.50" opacity="0.55" />
+      <line x1="15.98" y1="-90.60" x2="16.84" y2="-95.53" opacity="0.24" />
+      <line x1="31.47" y1="-86.45" x2="33.18" y2="-91.15" opacity="0.24" />
+      <line x1="46.00" y1="-79.67" x2="48.50" y2="-84.00" opacity="0.24" />
+      <line x1="59.14" y1="-70.48" x2="62.35" y2="-74.31" opacity="0.24" />
+      <line x1="70.48" y1="-59.14" x2="74.31" y2="-62.35" opacity="0.24" />
+      <line x1="79.67" y1="-46.00" x2="84.00" y2="-48.50" opacity="0.24" />
+      <line x1="86.45" y1="-31.47" x2="91.15" y2="-33.18" opacity="0.24" />
+      <line x1="90.60" y1="-15.98" x2="95.53" y2="-16.84" opacity="0.24" />
+      </g>
+
+      <!-- Mid primary trajectory ring -->
+      <circle cx="0" cy="0" r="68" stroke="#d4d4d8" stroke-width="1" opacity="0.8" />
+
+      <!-- Inner counter-rotating reticle -->
+      <g class="orbit-inner">
+        <circle cx="0" cy="0" r="40" stroke="#d4d4d8" stroke-width="0.9" stroke-dasharray="10 8" opacity="0.65" />
+        <circle cx="0" cy="0" r="3" fill="#d4d4d8" opacity="0.7" />
+      </g>
+
+      <!-- Orbiting end-effector tracking node -->
+      <g class="orbit-node">
+        <g transform="translate(68, 0)">
+          <circle cx="0" cy="0" r="7.5" stroke="#52525b" stroke-width="0.9" class="node-halo" />
+          <circle cx="0" cy="0" r="3.2" fill="#09090b" />
+        </g>
+        <!-- Secondary counter-phase ghost marker -->
+        <g transform="translate(-40, 0)">
+          <circle cx="0" cy="0" r="2.1" fill="#52525b" opacity="0.7" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Continuous phase-space harmonic curves (seamless 140px loop) -->
+    <g mask="url(#wave-mask)">
+      <path d="M 560.0,158.9 L 564.0,163.9 L 568.0,168.4 L 572.0,172.2 L 576.0,175.3 L 580.0,177.5 L 584.0,178.7 L 588.0,179.0 L 592.0,178.2 L 596.0,176.5 L 600.0,173.9 L 604.0,170.4 L 608.0,166.2 L 612.0,161.5 L 616.0,156.3 L 620.0,150.8 L 624.0,145.2 L 628.0,139.8 L 632.0,134.6 L 636.0,129.8 L 640.0,125.6 L 644.0,122.1 L 648.0,119.5 L 652.0,117.8 L 656.0,117.0 L 660.0,117.3 L 664.0,118.5 L 668.0,120.7 L 672.0,123.8 L 676.0,127.6 L 680.0,132.1 L 684.0,137.1 L 688.0,142.4 L 692.0,148.0 L 696.0,153.5 L 700.0,158.9 L 704.0,163.9 L 708.0,168.4 L 712.0,172.2 L 716.0,175.3 L 720.0,177.5 L 724.0,178.7 L 728.0,179.0 L 732.0,178.2 L 736.0,176.5 L 740.0,173.9 L 744.0,170.4 L 748.0,166.2 L 752.0,161.5 L 756.0,156.3 L 760.0,150.8 L 764.0,145.2 L 768.0,139.8 L 772.0,134.6 L 776.0,129.8 L 780.0,125.6 L 784.0,122.1 L 788.0,119.5 L 792.0,117.8 L 796.0,117.0 L 800.0,117.3 L 804.0,118.5 L 808.0,120.7 L 812.0,123.8 L 816.0,127.6 L 820.0,132.1 L 824.0,137.1 L 828.0,142.4 L 832.0,148.0 L 836.0,153.5 L 840.0,158.9 L 844.0,163.9 L 848.0,168.4 L 852.0,172.2 L 856.0,175.3 L 860.0,177.5 L 864.0,178.7 L 868.0,179.0 L 872.0,178.2 L 876.0,176.5 L 880.0,173.9 L 884.0,170.4 L 888.0,166.2 L 892.0,161.5 L 896.0,156.3 L 900.0,150.8 L 904.0,145.2 L 908.0,139.8 L 912.0,134.6 L 916.0,129.8 L 920.0,125.6 L 924.0,122.1 L 928.0,119.5 L 932.0,117.8 L 936.0,117.0 L 940.0,117.3 L 944.0,118.5 L 948.0,120.7 L 952.0,123.8 L 956.0,127.6 L 960.0,132.1 L 964.0,137.1 L 968.0,142.4 L 972.0,148.0 L 976.0,153.5 L 980.0,158.9 L 984.0,163.9 L 988.0,168.4 L 992.0,172.2 L 996.0,175.3 L 1000.0,177.5" stroke="#a1a1aa" stroke-width="0.85" opacity="0.34" class="wave-c" />
+      <path d="M 560.0,134.5 L 564.0,135.9 L 568.0,137.3 L 572.0,138.7 L 576.0,140.2 L 580.0,141.7 L 584.0,143.3 L 588.0,145.1 L 592.0,147.1 L 596.0,149.4 L 600.0,152.0 L 604.0,154.7 L 608.0,157.6 L 612.0,160.4 L 616.0,163.0 L 620.0,165.2 L 624.0,166.7 L 628.0,167.5 L 632.0,167.5 L 636.0,166.4 L 640.0,164.5 L 644.0,161.7 L 648.0,158.2 L 652.0,154.3 L 656.0,150.1 L 660.0,145.9 L 664.0,142.0 L 668.0,138.6 L 672.0,135.7 L 676.0,133.6 L 680.0,132.3 L 684.0,131.7 L 688.0,131.7 L 692.0,132.3 L 696.0,133.3 L 700.0,134.5 L 704.0,135.9 L 708.0,137.3 L 712.0,138.7 L 716.0,140.2 L 720.0,141.7 L 724.0,143.3 L 728.0,145.1 L 732.0,147.1 L 736.0,149.4 L 740.0,152.0 L 744.0,154.7 L 748.0,157.6 L 752.0,160.4 L 756.0,163.0 L 760.0,165.2 L 764.0,166.7 L 768.0,167.5 L 772.0,167.5 L 776.0,166.4 L 780.0,164.5 L 784.0,161.7 L 788.0,158.2 L 792.0,154.3 L 796.0,150.1 L 800.0,145.9 L 804.0,142.0 L 808.0,138.6 L 812.0,135.7 L 816.0,133.6 L 820.0,132.3 L 824.0,131.7 L 828.0,131.7 L 832.0,132.3 L 836.0,133.3 L 840.0,134.5 L 844.0,135.9 L 848.0,137.3 L 852.0,138.7 L 856.0,140.2 L 860.0,141.7 L 864.0,143.3 L 868.0,145.1 L 872.0,147.1 L 876.0,149.4 L 880.0,152.0 L 884.0,154.7 L 888.0,157.6 L 892.0,160.4 L 896.0,163.0 L 900.0,165.2 L 904.0,166.7 L 908.0,167.5 L 912.0,167.5 L 916.0,166.4 L 920.0,164.5 L 924.0,161.7 L 928.0,158.2 L 932.0,154.3 L 936.0,150.1 L 940.0,145.9 L 944.0,142.0 L 948.0,138.6 L 952.0,135.7 L 956.0,133.6 L 960.0,132.3 L 964.0,131.7 L 968.0,131.7 L 972.0,132.3 L 976.0,133.3 L 980.0,134.5 L 984.0,135.9 L 988.0,137.3 L 992.0,138.7 L 996.0,140.2 L 1000.0,141.7" stroke="#71717a" stroke-width="1.05" opacity="0.52" class="wave-b" />
+      <path d="M 560.0,145.2 L 564.0,139.6 L 568.0,134.7 L 572.0,130.7 L 576.0,127.7 L 580.0,125.8 L 584.0,125.0 L 588.0,125.0 L 592.0,125.8 L 596.0,127.2 L 600.0,128.9 L 604.0,130.9 L 608.0,132.9 L 612.0,134.9 L 616.0,136.9 L 620.0,139.1 L 624.0,141.3 L 628.0,143.8 L 632.0,146.6 L 636.0,149.8 L 640.0,153.4 L 644.0,157.3 L 648.0,161.4 L 652.0,165.3 L 656.0,169.0 L 660.0,172.2 L 664.0,174.4 L 668.0,175.6 L 672.0,175.5 L 676.0,174.1 L 680.0,171.4 L 684.0,167.5 L 688.0,162.6 L 692.0,157.0 L 696.0,151.1 L 700.0,145.2 L 704.0,139.6 L 708.0,134.7 L 712.0,130.7 L 716.0,127.7 L 720.0,125.8 L 724.0,125.0 L 728.0,125.0 L 732.0,125.8 L 736.0,127.2 L 740.0,128.9 L 744.0,130.9 L 748.0,132.9 L 752.0,134.9 L 756.0,136.9 L 760.0,139.1 L 764.0,141.3 L 768.0,143.8 L 772.0,146.6 L 776.0,149.8 L 780.0,153.4 L 784.0,157.3 L 788.0,161.4 L 792.0,165.3 L 796.0,169.0 L 800.0,172.2 L 804.0,174.4 L 808.0,175.6 L 812.0,175.5 L 816.0,174.1 L 820.0,171.4 L 824.0,167.5 L 828.0,162.6 L 832.0,157.0 L 836.0,151.1 L 840.0,145.2 L 844.0,139.6 L 848.0,134.7 L 852.0,130.7 L 856.0,127.7 L 860.0,125.8 L 864.0,125.0 L 868.0,125.0 L 872.0,125.8 L 876.0,127.2 L 880.0,128.9 L 884.0,130.9 L 888.0,132.9 L 892.0,134.9 L 896.0,136.9 L 900.0,139.1 L 904.0,141.3 L 908.0,143.8 L 912.0,146.6 L 916.0,149.8 L 920.0,153.4 L 924.0,157.3 L 928.0,161.4 L 932.0,165.3 L 936.0,169.0 L 940.0,172.2 L 944.0,174.4 L 948.0,175.6 L 952.0,175.5 L 956.0,174.1 L 960.0,171.4 L 964.0,167.5 L 968.0,162.6 L 972.0,157.0 L 976.0,151.1 L 980.0,145.2 L 984.0,139.6 L 988.0,134.7 L 992.0,130.7 L 996.0,127.7 L 1000.0,125.8" stroke="#18181b" stroke-width="1.4" opacity="0.82" class="wave-a" />
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- LEFT EDITORIAL TYPOGRAPHY                                 -->
+  <!-- ========================================================= -->
+
+  <!-- Eyebrow with live breathing dot -->
+  <g class="reveal-1">
+    <g transform="translate(53, 55)">
+      <circle cx="0" cy="0" r="3.2" fill="#09090b" opacity="0.35" class="dot-pulse" />
+      <circle cx="0" cy="0" r="3" fill="#09090b" opacity="0.85" />
+    </g>
+    <text x="66" y="59" class="font-sans" font-size="11.5" font-weight="400" letter-spacing="2.1" fill="#71717a">
+      JAMSHEER HUSSAIN K  —  KOCHI, INDIA
+    </text>
+  </g>
+
+  <!-- Display Headline -->
+  <g class="reveal-2">
+    <text x="48" y="126" class="font-sans" font-size="50" font-weight="300" letter-spacing="-1.6" fill="#09090b">
+      Simulation
+    </text>
+  </g>
+  <g class="reveal-3">
+    <text x="48" y="177" class="font-sans" font-size="50" font-weight="300" letter-spacing="-1.6" fill="#71717a">
+      &amp; Robot Learning
+    </text>
+  </g>
+
+  <!-- Concise editorial summary -->
+  <g class="reveal-4">
+    <text x="48" y="216" class="font-sans" font-size="14" font-weight="400" letter-spacing="0.1" fill="#52525b">
+      Virtual environments, learning pipelines &amp; perception — sim to real.
+    </text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM ARCHITECTURAL DIVIDER & FOCUS BAR                  -->
+  <!-- ========================================================= -->
+  <line x1="48" y1="256" x2="852" y2="256" stroke="#e4e4e7" stroke-width="1" />
+  <g clip-path="url(#divider-clip)">
+    <rect x="48" y="255.2" width="140" height="1.6" fill="url(#glint-grad)" class="glint-bar" />
+  </g>
+
+  <g class="reveal-5">
+    <text x="48" y="286" class="font-sans" font-size="10.5" font-weight="500" letter-spacing="1.7"><tspan class="focus-1" fill="#71717a">SIMULATION</tspan><tspan fill="#8c8c96" dx="14">·</tspan><tspan class="focus-2" fill="#71717a" dx="14">REINFORCEMENT LEARNING</tspan><tspan fill="#8c8c96" dx="14">·</tspan><tspan class="focus-3" fill="#71717a" dx="14">COMPUTER VISION</tspan><tspan fill="#8c8c96" dx="14">·</tspan><tspan class="focus-4" fill="#71717a" dx="14">DIGITAL TWINS</tspan></text>
+
+    <text x="852" y="286" text-anchor="end" class="font-mono" font-size="10" font-weight="400" letter-spacing="1.8" fill="#8c8c96">SIM → REAL</text>
+  </g>
+</svg>
